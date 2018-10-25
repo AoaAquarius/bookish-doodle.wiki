@@ -42,7 +42,7 @@ Top-10 pieces of advice for product managers to sell the dream:
 9. Learn to show some enthusiasm.
 10. Spend time with your team.
 
-#Principles of Product Discovery
+# Principles of Product Discovery
 The purpose of product discovery is to address these critical risks:
 * Will the customer buy this, or choose to use it? (Value risk)
 * Can the user figure out how to use it? (Usability risk)
