@@ -20,3 +20,31 @@ Generic touch points for user experience design:
 * How will a user share his experience with others?
 * How will customers receive an offline service?
 * What is the perceived responsiveness of the product?
+
+# The Alternative to Roadmaps
+Roadmaps have existed for so long because they serve two purposes, and these needs don't go away:
+* The first purpose is because the management of the company wants to make sure that teams are working on the highest-business-value items first.
+* The second purpose is because - since they're trying to run a business - there are cases where they need to make date-based commitments, and the roadmap is where they see and track those commitments(even though in most companies, they rarely trust the dates anymore).
+
+Product teams should prioritize business results rather than product ideas.
+High-integrity commitments are usually made too early. They are made before we know whether we can deliver on this obligation, and even more important, whether what we deliver will solve the problem for the customer.
+
+# Product Evangelism
+Top-10 pieces of advice for product managers to sell the dream:
+1. Use a prototype.
+2. Share the pain.
+3. Share the vision.
+4. Share learnings generously.
+5. Share credit generously.
+6. Learn how to give a great demo.
+7. Do your homework.
+8. Be genuinely excited.
+9. Learn to show some enthusiasm.
+10. Spend time with your team.
+
+#Principles of Product Discovery
+The purpose of product discovery is to address these critical risks:
+* Will the customer buy this, or choose to use it? (Value risk)
+* Can the user figure out how to use it? (Usability risk)
+* Can we build it? (Feasibility risk)
+* Does this solution work for our business? (Business viability risk)
