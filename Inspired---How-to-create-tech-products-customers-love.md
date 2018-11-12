@@ -48,3 +48,9 @@ The purpose of product discovery is to address these critical risks:
 * Can the user figure out how to use it? (Usability risk)
 * Can we build it? (Feasibility risk)
 * Does this solution work for our business? (Business viability risk)
+
+# Discovery Framing Techniques
+Three techniques for different-sized efforts:
+1. An opportunity assessment is designed for the vast majority of product work, which ranges from a simple optimization to a feature to a medium-sized project.
+2. A customer letter is designed for larger projects or initiatives that often have multiple goals and a more complicated desired outcome.
+3. A startup canvas for those time you're creating an entirely new product line or a new business.
