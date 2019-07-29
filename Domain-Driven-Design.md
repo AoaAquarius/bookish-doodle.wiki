@@ -8,3 +8,6 @@ Part II: The Building Blocks of a Model-Driven Design.
 Part III: Refactoring Toward Deeper Insight.
 Part IV: Strategic Design
 
+---------------------------------------------------------------------------------------------------------------------
+Part I Putting the Domain Model to Work
+A domain model is not a particular diagram; it is the idea that the diagram is intended to convey. It is not just the knowledge in a domain expert's head; it is a rigorously organized and selective abstraction of that knowledge.
