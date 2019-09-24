@@ -55,7 +55,15 @@ The primary purpose of architecture is to support the life cycle of the system. 
 
 A good architect maximizes the number of decisions not made.
 
+The strategy behind that facilitation is to leave as many options open as possible, for as long as possible.
+
 ## Independence
+
+A good architecture must support:
+* The use cases and operation of the system
+* The maintenance of the system
+* The development of the system
+* The deployment of the system
 
 ### Leaving Options Open
 
@@ -63,15 +71,13 @@ A good architecture makes the system easy to change, in all the ways that it mus
 
 ### Decoupling Layers
 
-For example, a system can be divides into decoupled horizontal layers - the UI, application-specific business rules, application-independent business rules, and the database.
+For example, a system can be divides into decoupled horizontal layers - the UI, application-specific business rules (the validation of input), application-independent business rules (the calculation of interest rates), and the database.
 
- 
 
 ### Decoupling Use Cases
 
 While layers are horizontal way to divide the system, use cases might be vertical ways to divide the system. For example, adding a new order and deleting a order will change at a different rate and for different reasons.
 
- 
 
 ### Decoupling Mode
 
