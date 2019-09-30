@@ -1,3 +1,59 @@
+# Chapter 5 Replication
+
+There are several reasons why you might want to replicate data:
+* To keep data geographically close to your users (and thus reduce latency)
+* To allow the system to continue working even if some of its parts have failed (and thus increase availability)
+* To scale out the number of machines that can serve read queries (and thus increase read throughput)
+
+## Leaders and Followers
+
+### Synchronous Versus Asynchronous Replication
+It is impractical for all followers to be synchronous: any one node outage would cause the whole system to grind to a halt. In practice, if you enable synchronous replication on a database, it usually means that one of the followers is synchronous, and the others are asynchronous. If the synchronous follower becomes unavailable or slow, one of the asynchronous followers is made synchronous. This guarantees that you have an up-to-date copy of the data on at least two nodes: the leader and one synchronous follower. This configuration is sometimes also called semi-synchronous.
+
+### Setting Up New Followers
+1. Take a consistent snapshot of the leader's database at some point in time - if possible, without taking a lock on the entire database. Most databases have this feature, as it is also required for backups. In some cases, third-party tools are needed, such as _innobackupex_ for MySQL.
+
+2. Copy the snapshot to the new follower node.
+
+3. The follower connects to the leader and requests all the data changes that have happened since the snapshot was taken. This requires that the snapshot is associated with an exact position in the leader's replication log. That position has various names: for example, PostgreSQL calls it the _log sequence number_, and MySQL calls it the _binlog coordinates_.
+
+4. When the follower has processed the backlog of data changes since the snapshot, we say it has _caught up_. It can now continue to process data changes from the leader as they happen.
+
+### Handling Node Outages
+
+Follower failure: Catch-up recovery
+Leader failure: Failover
+Failover can happen manually (an administrator is notified that the leader has failed and takes the necessary steps to make a new leader) or automatically. An automatic failover process usually consists of the following steps:
+1. Determining that the leader has failed.
+2. Choosing a new leader.
+3. Reconfiguring the system to use the new leader.
+
+
+### Implementation of Replication Logs
+
+Statement-based replication
+* Any statement that calls a non-deterministic function, is likely to generate a different value on each replica.
+* Autoincrementing column must be executed in exactly the same order on each replica. This can be limiting when there are multiple concurrently executing transactions.
+* Statements that may have side effects (triggers, stored procedures, user-defined functions) may result in different side effects on each replica.
+
+Write-ahead log (WAL) shipping
+* Used in PostgreSQL and Oracle.
+* Describe the data on a very low level. It makes replication closely coupled to the storage engine. It is not possible to run different version of the database software on the leader and the followers.
+   
+Logical (row-based) log replication
+* MySQL's binlog (when configured to use row-base replication) uses this approach.
+* For an inserted row, the log contains the new values of all columns.
+* For a deleted row, the log contains enough information to uniquely identify the row that was deleted.
+* For an update row, the log contains enough information to uniquely identify the updated row, and at least the new values updated.
+
+Trigger-based replication
+* Application level.
+
+### Problems with Replication Lag
+
+
+
+
 # Chapter 8 The Trouble with Distributed Systems
 
 
