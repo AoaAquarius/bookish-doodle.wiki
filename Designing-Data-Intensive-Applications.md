@@ -49,9 +49,72 @@ Logical (row-based) log replication
 Trigger-based replication
 * Application level.
 
-### Problems with Replication Lag
+## Problems with Replication Lag
+
+The delay between a write happening on the leader and being reflected on a follower is called replication lag.
+
+### Reading Your Own Writes
+
+How can we implement read-after-write consistency?
+* When reading something that the user may have modified, read it from the leader; otherwise, read it from a follower.
+* Track the time of the last update and, for one minute after the last update, make all reads from the leader.
+* The client can remember the timestamp of its most recent write - then the system can ensure that the replica serving any reads for that user reflects updates at least until that timestamp.
+
+Additional issues to consider when we want to provide cross-device read-after-write consistency:
+* The data storage for remembering the timestamp of the user's last update will need to be centralized.
+* If your approach requires reading from the leader, you may first need to route requests from all of a user's devices to the same datacenter (different datacenters scenario).
+
+### Monotonic Reads
+
+Monotonic reads is a guarantee that user won't see any stale data when querying multiple times. It's a lesser guarantee than strong consistency, but a stronger guarantee than eventual consistency.
+
+One way of achieving monotonic reads is to make sure that such user always makes their reads from the same replica (different users can read from different replicas). For example, the replica can be chosen based on a hash of the user ID, rather than randomly.However, if that replica fails, the user's queries will need to be rerouted to another replica.
+
+### Consistent Prefix Reads
+
+Consistent prefix reads says that if a sequence of writes happens in a certain order, then anyone reading those writes will see them appear in the same order.
+
+One solution is to make sure that any writes that are causally related to each other are written to the same partition - but in some applications that cannot be done efficiently.
 
 
+## Multi-Leader Replication
+
+### Use Cases for Multi-Leader Replication
+* Multi-datacenter operation (Performance, Tolerance of datacenter outages, Tolerance of network problems)
+* Clients with offline operation
+* Collaborative editing
+
+### Handling Write Conflicts
+There are various ways of achieving convergent conflict resolution:
+* Give each write a unique ID (a timestamp, a long random number, a UUID, or a hash of the key and value), pick the write with the highest ID as the winner, and throw away the other writes. This implies data loss.
+* Give each replica a unique ID, and let writes that originated at a higher-numbered replica always take precedence over writes that originated at a lower-numbered replica. This also implies data loss.
+* Somehow merge the values together - e.g., order them alphabetically and then concatenate them (like B/C).
+* Record the conflict in an explicit data structure that preserves all information, and write application code that resolves the conflict at some later time (perhaps by prompting the user).
+
+With multi-leader replication, writes may arrive in the wrong order at some replicas. To order these events correctly, a technique called _version vectors_ can be used. However, conflict detection techniques are poorly implemented in many multi-leader replication systems. For example, at the time of writing, PostgreSQL BDR does not provide causal ordering of writes, and Tungsten Replicator for MySQL doesn't even try to detect conflicts.
+
+
+## Leaderless Replication
+
+### Read repair and anti-entropy
+Two mechanisms are often used in Dynamo-style datastores:
+* Read repair: stale nodes are detected by reading operation
+* Anti-entropy: back-end job will find the differences and sync stale nodes.
+
+### Quorums for reading and writing
+If there are n replicas, every write must be confirmed by w nodes to be considered successful, and we must query at least r nodes for each read. You can think of r and w as the minimum number of votes required for the read or write to be valid. As long as w + r > n, we expect to get an up-to-date value when reading, because at least one of the r nodes we're reading from must be up to date.
+
+### Sloppy Quorums and Hinted Handoff
+In a use case that requires high availability and low latency, and that can tolerate occasional stale reads, sloppy quorums may apply. We accept writes anyway instead of meeting w, and write them to some nodes that are reachable but aren't among the n nodes. Once some of the original nodes recover from a failover, those writes will send to them from the sloppy quorums. This is called _hinted handoff_.
+
+## Detecting Concurrent Writes
+Whenever you have two operations A and B, there are three possibilities: either A happened before B, or B happened before A, or A and B are concurrent.
+
+Note that the server can determine whether two operations are concurrent by looking at the version numbers - it does not need to interpret the value itself (so the value could be any data structure). The algorithm works as follows:
+* The server maintains a version number for every key, increments the version number every time that key is written, and stores the new version number along with the value written.
+* When a client reads a key, the server returns all values that have not been over-written, as well as the latest version number. A client must read a key before writing.
+* When a client writes a key, it must include the version number from the prior read, and it must merge together all values that it received in the prior read.
+* When the server receives a write with a particular version number, it can over-write all values with that version number or below (since it knows that they have been merged into the new value), but it must keep all values with a higher version number (because those values are concurrent with the incoming write).
 
 
 # Chapter 8 The Trouble with Distributed Systems
