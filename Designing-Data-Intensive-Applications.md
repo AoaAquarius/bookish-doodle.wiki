@@ -117,6 +117,55 @@ Note that the server can determine whether two operations are concurrent by look
 * When the server receives a write with a particular version number, it can over-write all values with that version number or below (since it knows that they have been merged into the new value), but it must keep all values with a higher version number (because those values are concurrent with the incoming write).
 
 
+# Chapter 6 Partitioning
+
+The main reason for wanting to partition data is scalability.
+
+## Partitioning of Key-Value Data
+
+### Partitioning by Key Range
+
+### Partitioning by Hash of Key
+
+Consistent Hashing
+
+### Skewed Workloads and Relieving Hot Spots
+
+## Partitioning Secondary Indexes by Document
+
+There are two main approaches to partitioning a database with secondary indexes: document-based partitioning and term-based partitioning.
+
+Document-partitioned index is also know as a local index. Each partition is completely separate: each partition maintains its own secondary indexes, covering only the documents in that partition. It doesn't care what data is stored in other partitions. If you want to search for a second indexes, you need to send the query to all partitions, and combine all the results you get back.
+
+Term-based partitioning is also known as a global index. A global index must also be partitioned, but it can be partitioned differently from the primary key index. As before, we can partition the index by the term itself, or using a hash of the term. Partitioning by the term itself can be useful for range scans (e.g., on a numeric property, such as the asking price of the car), whereas partitioning on a hash of the term gives a more even distribution of load.
+
+The advantage of a term-partitioned index over a document-partitioned index is that it can make reads more efficient: rather than doing scatter/gather over all partitions, a client only needs to make a request to the partition containing the term that it wants. However, the downside of a term-partitioned index is that writes are slower and more complicated, because a write to a single document may now affect multiple partitions of the index. It would require a distributed transaction across all partitions affected by a write.
+
+## Rebalancing Partitions
+
+No matter which partitioning scheme is used, rebalancing is usually expected to meet some minimum requirements:
+* After rebalancing, the load should be shared fairly between the nodes in the cluster.
+* While rebalancing is happening, the database should continue accepting reads and writes.
+* No more data than necessary should be moved between nodes, to make rebalacing fast and to minimize the network and disk I/O load.
+
+### Strategies for Rebalancing
+* How not to do it: hash mod N
+* Fixed number of partitions: new node steals partitions from old nodes.
+* Dynamic partitioning: split when the size is over a threshhold, merge when the size if below a threshhold.
+* Partitioning proportionally to nodes: make the number of partitions proportional to the number of nodes - in other words, to have a fixed number of partitions per node. It is similar to consistent hashing.
+
+## Request Routing
+This is an instance of a more general problem called service discovery, which isn't limited to just databases.
+
+On a high level, there are a few different approaches to this problem:
+
+* Allow clients to contact any node. If that node owns the partition, it can handle the request; otherwise, it forwards the request to the appropriate node, receives the reply, and passes the reply along to the client.
+* Use a routing tier to transfer the requests. The routing tier does not directly handle requests.
+* Clients maintain the routing itself. Clients can directly contact partitions.
+
+## Parallel Query Execution
+The massively parallel processing (MMP) query optimizer breaks this complex query into a number of execution stages and partitions, many of which can be executed in parallel on different nodes of the database cluster. Queries that involve scanning over large parts of the dataset particularly benefit from such parallel execution.
+
 # Chapter 8 The Trouble with Distributed Systems
 
 
