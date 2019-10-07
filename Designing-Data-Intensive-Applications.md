@@ -166,8 +166,48 @@ On a high level, there are a few different approaches to this problem:
 ## Parallel Query Execution
 The massively parallel processing (MMP) query optimizer breaks this complex query into a number of execution stages and partitions, many of which can be executed in parallel on different nodes of the database cluster. Queries that involve scanning over large parts of the dataset particularly benefit from such parallel execution.
 
-# Chapter 8 The Trouble with Distributed Systems
+# Chapter 7 Transactions
 
+A transaction is a way for an application to group several reads and writes executed together into a logical unit.
+
+## The Meaning of ACID
+
+### Atomicity
+
+### Consistency
+The idea of ACID consistency is that you have certain statements about your data that must always be true - for example, in an accounting system, credits and debits across all accounts must always be balanced.
+
+Atomicity, isolation, and durability are properties of the database, whereas consistency is a property of the application. The application may rely on the database's atomicity and isolation properties in order to achieve consistency, but it's not up to the database alone.
+
+### Isolation
+
+The database ensures that when the transactions have committed, the result is the same as if they had run serially, even though in reality they may have run concurrently.
+
+### Durability
+
+Durability is the promise that once a transaction has committed successfully, any data it has written will not be forgotten, even if there is a hardware fault or the database crashes.
+
+## Isolation Levels
+
+### Read Committed
+
+The most basic level of transaction isolation is read committed. It makes two guarantees:
+1. When reading from the database, you will only see data that has been committed (no dirty reads).
+2. When writing to the database, you will only overwrite data that has been committed (no dirty writes).
+
+Read committed does not prevent the race condition between two counter increments.
+
+Implementing read committed: Most commonly, databases prevent dirty writes by using row-level locks: 
+
+### Snapshot Isolation and Repeatable Read
+
+Read skew: User see inconsistent snapshots. But if the user reloads the application, he/she will see consistent account balances. However some situations cannot tolerate such temporary inconsistency:
+* Backups
+* Analytic queries and integrity checks
+
+Snapshot isolation is the most common solution to this problem. The idea is that each transaction reads from a consistent snapshot of the database - that is, the transaction sees all the data that was committed in the database at the start of the transaction. Even if the data is subsequently changed by another transaction, each transaction sees only the old data from that particular point in time.
+
+# Chapter 8 The Trouble with Distributed Systems
 
 ## Differences between Cloud Computing and Supercomputing
 
