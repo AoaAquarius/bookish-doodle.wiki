@@ -127,3 +127,7 @@ We need them to have people and time willing to work closely with us. They need 
 It's critical to explain to each prospective member of the program that your job is to come up with a general product - something your company can successfully sell to a large number of customers.
 
 Not everyone agrees with me on this, but I don't personally like the customer to pay in advance to participate in this program. That makes this a different type of relationship. You want a partner in coming up with the product. You can take their money after you deliver them a product they love. That said, if you're a very early stage startup with little cash, you may have to bend this rule just a bit. A compromise is to have them put the money into escrow.
+
+## Platform/API Products
+The result of the program is a set of reference applications rather than reference customers. We focus on the successful applications created with our APIs.
+
