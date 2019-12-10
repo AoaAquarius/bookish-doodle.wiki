@@ -131,3 +131,32 @@ Not everyone agrees with me on this, but I don't personally like the customer to
 ### Platform/API Products
 The result of the program is a set of reference applications rather than reference customers. We focus on the successful applications created with our APIs.
 
+# Discovery Ideation Techniques
+
+## Customer Interviews
+Here's what we will always try to understand:
+* Are your customers who you think they are?
+* Do they really have the problems you think they have?
+* How does the customer solve this problem today?
+* What would be required for them to switch?
+
+Now there are lots of ways to get these answers, and if you have access to a user researcher, you would normally follow their lead. Here are some tips for getting the most out of these learning opportunities:
+* Frequency. Establish a regular cadence of customer interviews.
+* Purpose. You are not trying to prove anything during these interviews, one way or the other. You're just trying to understand and learn quickly.
+* Recruiting users and customers. Be sure to talk primarily to people in your intended target market. You're looking for about an hour of their time.
+* Location. 
+* Preparation. Be clear beforehand what problem it is you think they have, and think about how you'll either confirm or contradict that.
+* Who should attend. Usually, the designer drives, the product manager takes notes, and the developer observes.
+* Interview. Work to keep things natural and informal, ask open-ended questions, and try to learn what they're doing today (not so much what they wish they were doing).
+* Afterward. Debrief with your colleagues to see if you've all heard the same things and had the same learnings. If you made any promises to the customer during that session, be sure you keep them.
+
+## Concierge Test Technique
+A concierge test requires going out to the actual users and customers and asking them to show you how they work so that you can learn how to do their job, and so that you can work on providing them a much better solution.
+
+## The Power of Customer Misbehavior
+This technique is to allow, and even encourage our customers to use our products to solve problems other than what we planned for and officially support.
+
+## Hack Days
+There are two major benefits to these directed hack days.
+The first is practical, as the technique facilitates the inclusion of engineers at ideation.
+The second benefit is cultural.
