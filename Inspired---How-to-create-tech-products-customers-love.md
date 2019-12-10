@@ -82,16 +82,16 @@ Three techniques for different-sized efforts:
 
 One of the most important lessons in our industry is to fall in love with the problem, not the solution.
 
-# Opportunity Assessment Technique
+## Opportunity Assessment Technique
 The idea to answer four key questions about the discovery work you are about to undertake:
 1. What business objective is this work intended to address? (Objective)
 2. How will you know if you've succeeded? (Key results)
 3. What problem will this solve for our customers? (Customer problem)
 4. What type of customer are we focused on? (Target market)
 
-# Customer Letter Technique
+## Customer Letter Technique
 
-# Startup Canvas Technique
+## Startup Canvas Technique
 Look, if you can discover a solution that your customers love, then you can tackle the risks of monetization and scale. However, without that solution, the rest of your work is very likely going to be wasted. So, whether your constrained resource is cash or management's patience, you need to make sure you primarily use your time to discover a winning solution. Get that risk resolved first and then you can focus on the other risks.
 The point is that you don't need to spend your time doing pricing optimization testing, sales tools, marketing programs, and cutting costs, until and unless you have discovered a truly valuable product.
 
@@ -99,9 +99,9 @@ The point is that you don't need to spend your time doing pricing optimization t
 * Story Maps
 * Customer Discovery Program (recommended)
 
-# Customer Discovery Program Technique
+## Customer Discovery Program Technique
 
-## The Power of Reference Customers
+### The Power of Reference Customers
 Let's be clear about what it means to be a reference customer: This is a real customer (not friends or family), who is running your product in production (not a trial or prototype), who has paid real money for the product (it wasn't given away to entice them to use it), and, most important, who is willing to tell others how much they love your product (voluntarily and sincerely).
 
 We are discovering and developing a set of reference customers in parallel with discovering and developing the actual product. I will warn you that this technique that this technique takes substantial effort, primarily on the part of the product manager. I wish it were easier. But I will also say that if you do this technique, I consider it the single best leading indicator of future product success.
@@ -115,19 +115,19 @@ There are four main variations of this technique for four different situations:
 The core concept is the same for all four variations, but there are some differences. I'll describe the variation for businesses first and then describe the differences for each of the other uses.
 I also need to point out that you would not do this program for small efforts like features or minor projects. This is for larger efforts. Good examples would be creating a new product or business, taking an existing product to a new market or new geography or a redesign of a product.
 
-## Single Target Market
+### Single Target Market
 Do your best to persuade teams to not launch a product in the marketplace until after they have those six reference customers.
 The concept behind this technique is to focus on developing this set of reference customers for a specific target market, which then makes it easy for sales to go after those specific types of customers. Once we have those reference customers for that initial target market, we can move on to expanding the product to meet the needs of the next target market.
 
-## Recruiting the Prospective Reference Customers
+### Recruiting the Prospective Reference Customers
 We are looking for prospective customers that truly feel the pain and are near desperate for the solution we want to build. If they could find a solution that worked for them elsewhere, they would have already bought it.
 We need them to have people and time willing to work closely with us. They need to be willing to spend time with the product team, testing out early prototypes and helping the team ensure the product works well for them. If possible, we would like them to be well-recognized marquee names, because that will be of the most value to the sales and marketing staff.
 
-## The Relationship
+### The Relationship
 It's critical to explain to each prospective member of the program that your job is to come up with a general product - something your company can successfully sell to a large number of customers.
 
 Not everyone agrees with me on this, but I don't personally like the customer to pay in advance to participate in this program. That makes this a different type of relationship. You want a partner in coming up with the product. You can take their money after you deliver them a product they love. That said, if you're a very early stage startup with little cash, you may have to bend this rule just a bit. A compromise is to have them put the money into escrow.
 
-## Platform/API Products
+### Platform/API Products
 The result of the program is a set of reference applications rather than reference customers. We focus on the successful applications created with our APIs.
 
