@@ -160,3 +160,55 @@ This technique is to allow, and even encourage our customers to use our products
 There are two major benefits to these directed hack days.
 The first is practical, as the technique facilitates the inclusion of engineers at ideation.
 The second benefit is cultural.
+
+# Discovery Prototyping Techniques
+* Feasibility Prototypes
+* User Prototypes
+* Live-Data Prototypes
+* Hybrid Prototypes
+
+# Principles of Prototypes
+1. The overarching purpose of any form of prototype is to learn something at a much lower cost in terms of time and effort than building out a product.
+2. Realize that one of the key benefits of any form of prototype is to force you to think through a problem at a substantially deeper level than if we just talk about it or write something down.
+3. Similarly, a prototype is also a powerful tool for team collaboration.
+4. The fidelity primarily refers to how realistic the prototype looks. The principle is that we create the right level of fidelity for its intended purpose, and we acknowledge that lower fidelity is faster and cheaper than higher fidelity, so we only do higher fidelity when we need to.
+5. The primary purpose of a prototype is to tackle one or more product risks (value, usability, feasibility, or viability) in discovery; however, in many cases, the prototype goes on to provide a second benefit, which is to communicate to the engineers and the broader organization what needs to be built.
+
+## Feasibility Prototype Technique
+There are several situations wherein your engineers may identify a significant feasibility risk involved in solving a particular problem they are working on. Common examples include:
+* Algorithm concerns
+* Performance concerns
+* Scalability concerns
+* Fault tolerance concerns
+* Use of a technology the team has not used before
+* Use of a third-party component or service the team has not used before
+* Use of a legacy system the team has not used before
+* Dependency on new or related changes by other teams
+
+Whenever you hear stories of product teams that grossly underestimated the amount of work required to build and deliver something, this is usually the underlying reason.
+It may be that the engineers were simply too inexperienced with their estimates, that the engineers and product manager had an insufficient understanding of what was going to be needed, or that the product manager did not give the engineers sufficient time to truly investigate.
+
+## User Prototype Technique
+A user prototype is key to several types of validation and is also one of our most important communication tools.
+We have much better techniques for validating value, so it's important that you understand what a user prototype is not appropriate for.
+
+## Live-Data Prototype Technique
+The key is to be able to send some limited amount of traffic, and to collect analytics on how this live-data prototype is being used.
+A live-data prototype is just a small fraction of the productization effort, but you get big value from it. There are two big limitations you do have to keep in mind, however:
+* First, this is code, so engineers must create the live-data prototype, not your designers.
+* Second, this is not a commercially shippable product, it's not ready for primetime, and you can't run a business on it.
+
+## Hybrid Prototype Technique
+
+# Discovery Testing Techniques
+
+## Testing Usability
+* Recruiting Users to Test
+* Preparing the Test
+* Testing Your Prototype
+* Summarizing the Learning
+
+## Testing Value
+* Testing Demand
+* Testing Value Qualitatively
+* Testing Value Quantitatively
