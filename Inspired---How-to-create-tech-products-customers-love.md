@@ -212,3 +212,22 @@ A live-data prototype is just a small fraction of the productization effort, but
 * Testing Demand
 * Testing Value Qualitatively
 * Testing Value Quantitatively
+
+## Demand Testing Techniques
+* Fake door demand test: the idea is that we put the button or menu item into the user experience exactly where believe it should be. But, when the user clicks that button, rather than taking the user to the new feature, it instead takes the user to a special page that explains that you are studying the possibility of adding this new feature, and you are seeking customers to talk to about this. The page also provides a way for the user to volunteer (by providing their e-mail or phone number, for example).
+* The same basic concept applies to entire products. Rather than a button on a page, we set up the landing page for the new offering's product funnel. This is called a landing page demand test.
+
+## Qualitative Value Testing Techniques
+Qualitative testing of your product ideas with real users and customer is probably the single most important discovery activity for you and your product team.
+As product manager, you need to make sure you are at every single qualitative value test. Do not delegate this.
+
+### Interview First
+### Usability Test
+### Specific Value Tests
+* Using money to demonstrate value
+* Using reputation to demonstrate value
+* Using time to demonstrate value
+* Using access to demonstrate value
+### Iterating the Prototype
+
+## Quantitative Value Testing Techniques
