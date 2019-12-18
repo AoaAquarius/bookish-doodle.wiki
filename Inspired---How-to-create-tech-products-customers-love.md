@@ -231,3 +231,120 @@ As product manager, you need to make sure you are at every single qualitative va
 ### Iterating the Prototype
 
 ## Quantitative Value Testing Techniques
+While qualitative testing is all about fast learning and big insights, quantitative techniques are all about collecting evidence.
+
+The role of analytics:
+* Understand User and Customer Behavior
+* Measure Product Progress
+* Prove Whether Product Ideas Work
+* Inform Product Decisions
+* Inspire Product Work
+
+Here is the core set for most tech products:
+* User behavior analytics (click paths, engagement)
+* Business analytics (active users, conversion rate, lifetime value, retention)
+* Financial analytics (ASP, billings, time to close)
+* Performance (load time, uptime)
+* Operational costs (storage, hosting)
+* Go-to-market costs (acquisition costs, cost of sales, programs)
+* Sentiment (NPS, customer satisfaction, surveys)
+
+### A/B Testing
+### Invite-Only Testing
+### Customer Discovery Program
+
+## Testing Feasibility
+When we talk about validating feasibility, the engineers are really trying to answer several related questions:
+* Do we know how to build this?
+* Do we have the skills on the team to build this?
+* Do we have enough time to build this?
+* Do we need any architectural changes to build this?
+* Do we have on hand all the components we need to build this?
+* Do we understand the dependencies involved in building this?
+* Will the performance be acceptable?
+* Will it scale to the levels we need?
+* Do we have the infrastructure necessary to test and run this?
+* Can we afford the cost to provision this?
+
+## Testing Business Viability
+* Marketing
+* Sales
+* Customer Success
+* Finance
+* Legal
+* Business Development
+* Security
+
+# Transformation Techniques
+
+## Discovery Sprint Techniques
+A discovery sprint is a one-week time box of product discovery work, designed to tackle a substantial problem or risk your product team is facing.
+
+Must read book for product manager:
+Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days
+
+## Pilot Team Technique
+The idea is that you look for a product team to volunteer to try out some new techniques. You let them run for a while (usually a quarter or two) with this new way of working and see how this goes.
+
+## Weaning an Organization Off Roadmaps
+For this to work, it's important to acknowledge the two big reasons why stakeholders especially are so attracted to roadmaps:
+1. They want some visibility into what you are working on and assurance that you are working on the most important items.
+2. They want to be able to plan the business and need to know when critical things will happen.
+The modern alternative to roadmaps discussed here addresses both of these concerns. Teams work on the prioritized business objectives determined by the leaders; we share our key results transparently; and we commit to high-integrity commitments when critical delivery dates are needed.
+
+# Process @ Scale
+
+## Managing Stakeholders
+One practical test of whether a person is considered a stakeholder is whether or not they have veto power, or can otherwise prevent your work from launching.
+
+## Communicating Product Learnings
+
+
+# Good Product Team / Bad Product Team
+
+# Top Reasons for Loss of Innovation
+Organizations that lose the ability to innovate at scale are inevitably missing one or more of the following attributes:
+1. Customer-centric culture.
+2. Compelling product vision.
+3. Focused product strategy.
+4. Strong product managers.
+5. Stable product teams.
+6. Engineers in discovery.
+7. Corporate courage.
+8. Empowered product teams.
+9. Product mindset.
+10. Time to innovate.
+
+# Top Reasons for Loss of Velocity
+If you are seeing a slowdown, these are the first things to look for.
+1. Technical debt.
+2. Lack of strong product managers.
+3. Lack of delivery management.
+4. Infrequent release cycles.
+5. Lack of product vision and strategy.
+6. Lack of co-located, durable product teams.
+7. Not including engineers early enough during product discovery.
+8. Not utilizing product design in discovery and instead having them try to do their work at the same time the engineers are trying to build.
+9. Changing priorities.
+10. A consensus culture.
+
+# Establishing a Strong Product Culture
+Product culture has two dimensions. Innovation and Execution.
+
+What does it really mean to have a strong innovation culture?
+* Culture of experimentation
+* Culture of open minds
+* Culture of empowerment
+* Culture of technology
+* Culture of business and customer-savvy teams
+* Culture of skill-set and staff diversity
+* Culture of discovery techniques
+
+What does it really mean to have a strong execution culture?
+* Culture of urgency
+* Culture of high-integrity commitments
+* Culture of empowerment
+* Culture of accountability
+* Culture of collaboration
+* Culture of results
+* Culture of recognition
