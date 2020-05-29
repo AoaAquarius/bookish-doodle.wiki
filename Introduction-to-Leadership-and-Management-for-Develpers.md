@@ -15,6 +15,8 @@ only works if they want it, and they do the required work. You can't do it for t
 * Look for ways to combine individual strengths
 * If it's someone you care about...
 
+# Leadership Topics
+
 Look for people's strength.
 
 ## Debugging Human Interaction
