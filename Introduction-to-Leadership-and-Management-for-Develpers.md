@@ -226,3 +226,220 @@ The manager may know more about the situation than you do
 
 ## Communicating with the non-technical
 * They aren't stupid, just ignorant
+
+# Leadership Topics
+## Keeping Promises
+* Keep your commitments
+* If you want something done, find someone who is already busy...
+* Don't overcommit
+
+## Stay Positive
+
+## Morale and Motivation
+* The greatest influence on morale is leadership (particularly role modeling)
+* Be explicit - Be sincere
+
+## Talking With People Who Are Smarter Than You
+* How do you measure the quality of programmer?
+  It's a matter of option
+* You'll be dealing with some who are "better" and some who are "worse" than you
+
+When you are the expert
+* Developers respect expertise, so if you know your stuff, you will earn respect
+* Never fake it - if you don't know something, admit it and learn
+* It's a balancing act...
+  Too easy: you may seem condescending
+  Too hard: nobody will understand you
+
+When you are not the expert
+* You can't be expert at everything, so this will happen
+* If you go into management, it will happen more often
+  Explain your reasoning - the developers may not care about your reasoning, but at least they'll recognize that you are according to some logic
+* Ask questions
+  Don't fake knowledge you don't have
+
+## Group Problem Solving
+* Before trying to solve problem, make sure everyone agrees that there is a problem!
+
+1. Brainstorming
+* The goal is to generate possible solutions
+* The classic approach is to shout out ideas and write them down
+  No judgment or feedback allowed
+* Collecting individual suggestions can also work
+* Look for the second great idea
+
+2. Choose a solution
+* Decision mechanism varies by organizations
+  Some organizations are so risk averse they can't make any decisions at all!
+* Be sure to ask - will the solution solve the problem?
+  And do you still agree on the nature of the problem? If not, start over.
+
+3. Define a review process
+* Define a criteria by which to measure the results
+* Schedule a date to review the results and see if the problem was solved
+
+## Assertiveness
+### Aggressive
+* Stance - Learning forward
+* Invading personal space
+* Volume (loud)
+* Verbal attacks
+* Threats
+
+### Passive
+* Stance - Learning back
+* Retreating
+* Volume (quiet)
+* Ignoring attacks (Silence, or laughing it off)
+* Tone (Apologetic, weak)
+
+### Assertiveness
+* Stance - Straight
+* Hold your ground
+* Volume (moderate)
+* Respond to attacks calmly (Reasonable but firm)
+* Tone (Steady)
+
+## Stay Calm
+Choose an emotional stance that represents where you want the group to go
+* If the group is were you want to be - join them (it reinforces the current state)
+* If the group has low morale and you want to energize them, be passionate and excited
+* If the group is in panic and stressed, be calm and relaxed
+
+You may need to take things in stages
+* If you're too far from the group, you'll be seen as out of touch, not as a leader
+* Remember, this works in both directions
+
+## Leading from the inside
+You can't lead people where they won't follow
+To lead effectively you have to be part of the group, and a bit apart as well
+Joining in on social activities is important
+
+## Allies and Enemies
+* If you agree with everyone, everyone will be your friend
+  and if you're a politician, you'll get their vote. Can you say pandering?
+* If you take a stand, some people will disagree with you
+  It's an inevitable part of leadership
+* Allies - those who will look for reasons to agree with you and help you
+* Enemies - those who will look for reasons to disagree with you and get in your way
+
+### Dealing with enemies
+* Find common ground
+
+### Pick your battles
+* Don't fight when you don't care about the outcome
+* Prioritize - be sure you know which outcomes you care most about
+* Support others who are fighting for your issues - let them take the lead if they wish
+
+## Plant Seeds
+* Leadership techniques take time to work
+* Small actions can have large results
+
+# Management Topics
+## The Vision Thing
+If everyone shares a common vision, everyone is more likely to make decisions that correspond to the vision
+Reward the people who implements the vision and correct them when they go against the vision
+
+## Tools and Efficiency
+* Salaries are expensive - Tools, software and meals are not
+* Tools help attract talent
+* Tools help build respect and loyalty
+
+## Backing up your team
+* Monitor (but don't micromanage) communication between your team and others
+* It's not an easy place to be, as you are responsible both to your team, and to the company
+
+### Criticism should go through you
+
+### Our view of managers
+* We want good managers - we don't always get them
+* We don't understand what managers do (at least not early in our careers)
+* Backing up your team is one of the single most important things you should do as a manager
+
+## Rewarding your team
+* Acknowledgement is important - we all want to feel appreciated
+* Acknowledge privately and publically - make it specific
+* Gifts: Inexpensive but meaningful, or expensive
+!!!NEVER GO CHEAP
+* A bonus or raise - extra stock options if you're a startup
+
+### Feedback
+* Don't wait for review time for feedback
+- Positive feedback builds motivation
+- Early critical feedback makes it possible to fix problems early, and sets people up to succeed
+* Positive feedback can be public or private
+* Negative feedback should always be private!
+
+## The dilemma of technical management
+* You will not be expert at all of the technologies used by your team
+
+## Decisions
+* Making decisions is part of the job
+- Making decisions can be scary
+
+General suggestions:
+* It is better to ask forgiveness than ask permission
+* Don't make decisions that don't need making - not making a decision, is a decision
+* If you delegate a decision, make it real
+* Collect as much information and advice as you can - You'll rarely have as much as you need or want
+
+## Other people's problems
+When people come to you with a problem
+* The more you do to help them learn to solve problems, the less you'll need to deal with them yourself
+When people come to you for a decision
+* Always ask for a recommendation
+- You'll get more information and they may come up with solutions you won't think of
+- They may realize that no decision is really needed
+- If you do make a decision, it's more likely they'll understand your reasoning, having been forced to consider the issue in-depth
+
+## Predictability
+Being predictable is good
+* It's a form of integrity
+* It makes it easier for others to meet expectations
+* Lack of predictability creates more work (for you) and wastes everyone's time
+
+Avoid surprises (particularly bad ones)
+* Give people time to prepare - they'll be more efficient
+* Good surprises can be ok, but also can compromise efficiency
+
+## Scheduling and Other Promises
+* It is always best to under promise and over deliver
+* If you can consistently do this with software, you are indeed a miracle worker
+
+### Software Scheduling
+* If you can't do it, you have some homework to do
+* You can't really schedule, without some degree of design
+- And if you're a consultant, you often can't design without some degree of scheduling
+But what if you're stuck with an impossible schedule?
+* Crunch Mode
+- Tired developers are less productive and make mistakes
+- Be sure to set the example
+- If necessary, update your resume
+* Push back - if you can
+
+## Hiring and Firing
+
+## Treat Individuals as Individuals
+* Try to understand individual goals and needs
+- To find out what they are, ask
+- Adjust the way you treat people based on individual characteristics
+* Your primary job is not to help people to grow
+- It's to utilize people's strengths efficiently to accomplish a task
+- Play to people's strengths
+- Combine strengths to compensate for weaknesses
+
+### Helping People Grow
+* Remember, you can't fix people
+- Help only when asked
+* Offer opportunities for growth
+- But don't compromise (too much) on getting the job done
+* People don't always know what they want
+- Don't try to figure it out for them
+
+## Managing Friends
+* It can get complicated
+* The business relationship can impact the personal one
+- Especially if you were friends first
+* Good communication will help
+* When a friend leaves, wish them luck
+- They may hire you one day
